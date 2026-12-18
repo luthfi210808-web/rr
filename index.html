@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Raihan Fatahillah C, siswa SMK Yadika Tanjungsari jurusan TKJ dengan minat di bidang IT Networking.">
+  <title>Raihan Fatahillah C | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Lewati ke konten</a>
+
+  <div class="loader" id="loader" aria-hidden="true"><span>RF</span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Kembali ke beranda">RF<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti mode terang atau gelap">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="grid-overlay"></span>
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="role hero-anim" style="--d:.1s">IT Networking Enthusiast | SMK Student</p>
+          <h1 class="hero-title hero-anim" style="--d:.2s">
+            Raihan<br>
+            <span class="accent">Fatahillah C</span>
+          </h1>
+          <p class="hero-desc hero-anim" style="--d:.35s">
+            Saya siswa SMK jurusan Teknik Komputer dan Jaringan yang fokus pada dunia jaringan komputer,
+            mulai dari pembuatan kabel LAN hingga memahami cara perangkat saling terhubung.
+          </p>
+          <div class="hero-cta hero-anim" style="--d:.5s">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="assets/documents/CV-Raihan-Fatahillah.pdf" class="btn btn-ghost" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--d:.3s">
+          <div class="profile-frame">
+            <img src="assets/images/profile.svg" alt="Foto profil Raihan Fatahillah C" width="420" height="520">
+          </div>
+          <div class="float-card fc-1" aria-hidden="true"><i class="fa-solid fa-plug"></i> UTP · RJ45</div>
+          <div class="float-card fc-2" aria-hidden="true"><i class="fa-brands fa-linux"></i> Linux</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bagian About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>About me</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Saya adalah siswa <strong>SMK Yadika Tanjungsari</strong> jurusan
+              <strong>Teknik Komputer dan Jaringan (TKJ)</strong>, kelas XII. Ketertarikan saya pada jaringan
+              komputer membuat saya senang mempelajari hal-hal detail, dari pembuatan kabel UTP hingga cara
+              perangkat saling berkomunikasi.
+            </p>
+            <p>
+              Di luar kelas, saya belajar mengoperasikan komputer dan aplikasi perkantoran, serta mengeksplorasi
+              dunia web dan Linux. Saya percaya kemampuan tumbuh paling cepat ketika dipraktikkan langsung.
+            </p>
+          </div>
+
+          <div class="info-grid" data-stagger>
+            <div class="info-card">
+              <i class="fa-solid fa-graduation-cap info-icon" aria-hidden="true"></i>
+              <h3>Pendidikan</h3>
+              <p>SMK Yadika Tanjungsari</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-laptop-code info-icon" aria-hidden="true"></i>
+              <h3>Jurusan</h3>
+              <p>Teknik Komputer dan Jaringan, XII TKJ 1</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-briefcase info-icon" aria-hidden="true"></i>
+              <h3>Pengalaman</h3>
+              <p>PKL di Kominfo Sumedang</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-bullseye info-icon" aria-hidden="true"></i>
+              <h3>Minat</h3>
+              <p>Computer Networking, Linux, Web Development</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Skills</h2>
+        </header>
+
+        <h3 class="sub-title reveal">Hard skills</h3>
+        <div class="skills-grid" data-stagger>
+          <article class="skill-card">
+            <i class="fa-solid fa-network-wired skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Computer Networking</h4>
+              <p>Memahami konsep dasar jaringan dan cara perangkat saling terhubung.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-tower-broadcast skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Fiber Optic Installation</h4>
+              <p>Dasar-dasar instalasi kabel serat optik untuk jaringan.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-sitemap skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Router &amp; Switch Configuration</h4>
+              <p>Konfigurasi dasar perangkat router dan switch.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-screwdriver-wrench skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Network Troubleshooting</h4>
+              <p>Mengidentifikasi dan memperbaiki gangguan pada jaringan.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-brands fa-linux skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Linux Administration</h4>
+              <p>Pengelolaan sistem operasi Linux tingkat dasar.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-code skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>HTML, CSS, JavaScript</h4>
+              <p>Membangun tampilan dan interaksi halaman web.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-plug skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Crimping Kabel UTP RJ45</h4>
+              <p>Membuat kabel jaringan LAN dengan konektor RJ45.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-table skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Microsoft Word &amp; Excel</h4>
+              <p>Mengolah dokumen dan data untuk kebutuhan perkantoran.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <i class="fa-solid fa-desktop skill-icon" aria-hidden="true"></i>
+            <div>
+              <h4>Mengoperasikan Komputer</h4>
+              <p>Menggunakan komputer untuk belajar dan bekerja sehari-hari.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-title reveal">Soft skills</h3>
+        <div class="chips" data-stagger>
+          <span class="chip"><i class="fa-solid fa-comments" aria-hidden="true"></i> Communication</span>
+          <span class="chip"><i class="fa-solid fa-users" aria-hidden="true"></i> Teamwork</span>
+          <span class="chip"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> Problem Solving</span>
+          <span class="chip"><i class="fa-solid fa-clock" aria-hidden="true"></i> Time Management</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Projects</h2>
+          <p class="section-note">Contoh project. Ganti dengan karya Anda sendiri.</p>
+        </header>
+
+        <div class="projects-grid" data-stagger>
+          <article class="project-card">
+            <div class="project-thumb">
+              <span class="badge">Contoh</span>
+              <i class="fa-solid fa-plug" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>Instalasi Kabel UTP &amp; RJ45</h3>
+              <p>Praktik pembuatan kabel jaringan LAN menggunakan kabel UTP dan konektor RJ45.</p>
+              <div class="tags"><span class="tag">UTP</span><span class="tag">RJ45</span><span class="tag">LAN</span></div>
+              <a href="#contact" class="project-link">Diskusikan project ini <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <span class="badge">Contoh</span>
+              <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>Desain Topologi LAN</h3>
+              <p>Contoh perancangan topologi jaringan sederhana untuk lingkungan sekolah.</p>
+              <div class="tags"><span class="tag">Topologi</span><span class="tag">Networking</span></div>
+              <a href="#contact" class="project-link">Diskusikan project ini <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <span class="badge">Contoh</span>
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>Website Portofolio</h3>
+              <p>Website ini dibangun dengan HTML, CSS, dan JavaScript murni tanpa framework.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <a href="#contact" class="project-link">Diskusikan project ini <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Experience</h2>
+        </header>
+
+        <ol class="timeline" data-stagger>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="tag">Pendidikan</span>
+              <h3>Teknik Komputer dan Jaringan, XII TKJ 1</h3>
+              <p class="timeline-org">SMK Yadika Tanjungsari</p>
+              <p>Fokus pada jaringan komputer, instalasi perangkat, dan pengoperasian sistem.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="tag">Praktik Sekolah</span>
+              <h3>Praktik Jaringan LAN</h3>
+              <p class="timeline-org">SMK Yadika Tanjungsari</p>
+              <p>Melakukan praktik pembuatan kabel jaringan LAN.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="tag">PKL</span>
+              <h3>Praktik Kerja Lapangan</h3>
+              <p class="timeline-org">Kominfo Sumedang</p>
+              <p>Melaksanakan PKL di Kominfo Sumedang untuk menerapkan ilmu TKJ di dunia kerja.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2 class="contact-title">Mari terhubung</h2>
+          <p class="contact-lead">
+            Terbuka untuk diskusi tentang jaringan, belajar bersama, atau kolaborasi. Pilih kanal yang paling nyaman untuk Anda.
+          </p>
+
+          <div class="social-grid" data-stagger>
+            <!-- Ganti nomor WhatsApp jika perlu. Format: 62 + nomor tanpa 0 di depan -->
+            <a class="social-btn" href="https://wa.me/6281573052750" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <span><small>WhatsApp</small><strong>0815-7305-2750</strong></span>
+            </a>
+            <!-- Email dummy: ganti dengan email Anda -->
+            <a class="social-btn" href="mailto:raihan@example.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span><small>Email</small><strong>raihan@example.com</strong></span>
+            </a>
+            <a class="social-btn" href="https://instagram.com/raihannfat" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <span><small>Instagram</small><strong>@raihannfat</strong></span>
+            </a>
+            <!-- GitHub dummy: ganti dengan username GitHub Anda -->
+            <a class="social-btn" href="https://github.com/username" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span><small>GitHub</small><strong>github.com/username</strong></span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+          <div class="field">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Nama lengkap">
+            <span class="error-msg" id="name-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+            <span class="error-msg" id="email-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" placeholder="Tulis pesan Anda"></textarea>
+            <span class="error-msg" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Kirim pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Raihan Fatahillah C</p>
+        <p class="footer-copy">IT Networking Enthusiast. &copy; <span id="year">2026</span>. All rights reserved.</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://wa.me/6281573052750" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="https://instagram.com/raihannfat" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://github.com/username" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
